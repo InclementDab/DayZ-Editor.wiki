@@ -1,0 +1,35 @@
+DayZ Editor features a ton of shortcuts to keep you moving quickly with whatever you are doing.
+
+
+### File Commands
+| Command | Key              |
+|---------|------------------|
+| New     | Ctrl + N         |
+| Save    | Ctrl + S         |
+| Save As | Ctrl + Shift + S |
+| Open    | Ctrl + O         |
+| Close   | Ctrl + W         |
+
+
+### Object Commands
+| Command           | Key      |
+|-------------------|----------|
+| Undo              | Ctrl + Z |
+| Redo              | Ctrl + Y |
+| Select All        | Ctrl + A |
+| Delete            | Delete   |
+| Cut               | Ctrl + X |
+| Copy              | Ctrl + C |
+| Paste             | Ctrl + V |
+| Object Properties | Ctrl + T |
+
+### Placement Commands
+| Command               | Key                  |
+|-----------------------|----------------------|
+| Toggle Magnet Mode    | Ctrl + 1             |
+| Toggle Ground Mode    | Ctrl + 2             |
+| Toggle Snap Mode      | Ctrl + 3             |
+| Toggle Collision Mode | Ctrl + 4             |
+| Make Selection        | Click Object         |
+| Toggle Selection      | Ctrl + Click Object  |
+| Continuous Selection  | Shift + Click Object |
