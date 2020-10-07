@@ -15,7 +15,10 @@ All you have to do is to subscribe to the following mods from steam :
 ### 3. Click on the "Play" button
 ![play button](https://i.imgur.com/FQ4tAjd.png)
 ### 5. Select the map
-First click on "Open Editor"
+First click on "**Open Editor**"
+
 ![Open editor](https://i.imgur.com/Kud6Oq1.png)
-Then select the map you want to play on and click "Select"
+
+**Then select the map** you want to play on and click "Select"
+
 ![Select the map](https://i.imgur.com/35DPC1f.png)
