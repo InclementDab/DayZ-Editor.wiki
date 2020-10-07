@@ -1,1 +1,21 @@
-Welcome to the DayZ-Editor wiki!
+![dayz editor](https://i.imgur.com/cLCON3V.png)
+
+The DayZ Editor is a 3D Map editing tool. Designed for creating environments, playing with mechanics, or just general fooling around (we even have a paint brush for trees!)
+
+Please note, this is the first public build of the DayZ Editor, so please expect some bugs and problems! If you experience any bugs or problems, please join our Discord and report them to us!
+
+### General Wiki
+* [Installing the mod](https://github.com/InclementDab/DayZ-Editor/wiki/Installing-the-mod)
+* [Controls](https://github.com/InclementDab/DayZ-Editor/wiki/Home/) SOON
+* [Brush Tool](https://github.com/InclementDab/DayZ-Editor/wiki/Home/) SOON
+* [Loot Editing](https://github.com/InclementDab/DayZ-Editor/wiki/Home/) SOON
+
+### Server Hosting
+* [How to import mapping](https://github.com/InclementDab/DayZ-Editor/wiki/Home/) SOON
+* [How to export mapping](https://github.com/InclementDab/DayZ-Editor/wiki/Home/) SOON
+
+### Modding
+* [DayZ Editor Scripts repository](https://github.com/InclementDab/DayZ-Editor/tree/master/DayZEditor)
+
+
+We're grateful to hear any feedback and suggestions from anyone, the best place to give it to us would be our [Discord](https://discord.gg/z65nVkU), please also join if you have any questions you would like to ask us!
