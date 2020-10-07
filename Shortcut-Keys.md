@@ -34,3 +34,18 @@ All shortcuts are also denoted in-game when hovering over desired button. Or in 
 | Make Selection        | Click Object         |
 | Toggle Selection      | Ctrl + Click Object  |
 | Continuous Selection  | Shift + Click Object |
+
+### Interface Commands
+| Command      | Key         |
+|--------------|-------------|
+| Open Map     | M           |
+| Toggle UI    | Y           |
+
+### Movement Commands
+| Command | Key              |
+|---------|------------------|
+| Teleport to cursor position     | Middle mouse           |
+| Slow speed    | ALT             |
+| Fast speed    | SHIFT           |
+| Go up         | Q               |
+| Go down       | Z               |
