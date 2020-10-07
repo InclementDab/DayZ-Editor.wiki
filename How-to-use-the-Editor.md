@@ -74,8 +74,8 @@ Allows you to edit your camera views properties (Good for cinematics, screenshot
 
 ### Reload Brushes
 
-### Environment:  Allows editing of Time and Weathering of the Environment
-
+### Environment
+Allows editing of Time and Weathering of the Environment
 
 # Saving your map
 
