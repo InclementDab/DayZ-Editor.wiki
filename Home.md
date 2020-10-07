@@ -6,7 +6,7 @@ Please note, this is the first public build of the DayZ Editor, so please expect
 
 ### General Wiki
 * [Installing the mod](https://github.com/InclementDab/DayZ-Editor/wiki/Installing-the-mod)
-* [Controls](https://github.com/InclementDab/DayZ-Editor/wiki/Home/) SOON
+* [Shortcut Keys](https://github.com/InclementDab/DayZ-Editor/wiki/Shortcut-Keys)
 
 ### Mapping
 * [How to import mapping](https://github.com/InclementDab/DayZ-Editor/wiki/Home/) SOON
