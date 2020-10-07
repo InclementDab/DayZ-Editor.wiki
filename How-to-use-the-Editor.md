@@ -1,0 +1,90 @@
+# Getting Started
+
+When loading the mod for the first time, you will be brought to the main loading screen, It is a little bit different than the normal DayZ loading screen. 
+
+Start by selecting a Map (A load button for existing maps that have been created via modding will be available soon)
+
+The editor will spawn you in with your character, There will be an Overwhelming UI, but do not worry.
+
+By pressing “Home” on your keyboard, you will be brought away from your character.
+
+The left side of the UI is the area that displays all the items and objects available in DayZ and other modded items that are buildable. 
+The right side of the screen displays items and objects that you have already placed.
+[Item collision will not be available until the object/item is server side]
+
+# Adding your first object
+
+Magnet mode
+
+Sometimes objects are not completely flat to the surface they are placed on, for example, buildings on hillsides will be flat and showing their underside. To fix this issue, the editor features a tool called “Magnet mode”
+
+You can activate the Magnet Mode by clicking the Magnet Mode Button, or by pressing CTRL+1
+
+Grounding Mode
+Sometimes you will want to place items at a certain Y (height) level. Grounding mode enables you to keep the item at the set height chosen by activating the tool. Indicated by a yellow line under the object.
+
+You can activate the Grounding mode by clicking the Grounding Mode Button, or by pressing 
+CTRL+2
+
+Collision Mode
+By activating Collision mode, you are able to enable collision between objects in the editor, this is good for ensuring objects such as buildings etc do not clip into each other. It is also useful for placing items onto furniture etc.
+
+You can activate the Collision mode by clicking the Collision Mode Button, or by pressing CTRL+4
+
+Multi Spawning
+By holding down Left Shift while spawning items, you will create multiples of that item while dragging the mouse to the desired points
+
+
+
+
+
+
+
+
+
+
+
+EDIT PROPERTIES
+To open the properties menu, you can right click the chosen object to edit the object properties, or you can hit Ctrl+T 
+
+When editing properties, you can use SCROLL WHEEL to accurately change properties, or you can manually type the desired property.
+The properties tab allows you to edit Translation, Rotation on all axis, and Scale.
+[NOTE, Object scale will be reset once the object is moved from its position]
+
+
+Undo and Redo
+To undo, you can click the Undo or Redo buttons on the upper toolbar, Undo and Redo is useful for changing motions.
+ 
+Cut, Copy and Paste
+As standard, you can copy and paste selections using the Cut, Copy and Paste tools.
+The Cut, Copy and Paste tools adhere to the Grounding mode.
+
+
+File:
+
+Save: The save option opens up a window for you to name and save your file. This will save all objects placed in the map. In your Profiles folder on your PC, you will have an Editor Folder, this will contain your .dze file.
+
+Open: Used for opening up your saved files [THIS WILL DELETE WHATEVER UNSAVED OBJECTS ARE IN YOUR MAP]
+
+Export: Allows you to export Map files in either init.c, VPP, .map and Terrain Editor.
+
+
+Edit:
+
+
+View:
+Camera Editor: Allows you to edit your camera views properties (Good for cinematics, screenshots etc)
+
+
+Editor:
+
+Reload UI
+
+Reload Brushes
+
+Environment:  Allows editing of Time and Weathering of the Environment
+
+
+# Saving your map
+
+# Loading your map
