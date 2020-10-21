@@ -10,8 +10,8 @@ Please note, this is the first public build of the DayZ Editor, so please expect
 * [Shortcut Keys](https://github.com/InclementDab/DayZ-Editor/wiki/Shortcut-Keys)
 
 ### Mapping
-* [How to import mapping](https://github.com/InclementDab/DayZ-Editor/wiki/Home/) SOON
-* [How to export mapping](https://github.com/InclementDab/DayZ-Editor/wiki/Home/) SOON
+* [How to import mapping](https://github.com/InclementDab/DayZ-Editor/wiki/How-to-import-mapping)
+* [How to export mapping](https://github.com/InclementDab/DayZ-Editor/wiki/How-to-export-mapping)
 * [Brush Tool](https://github.com/InclementDab/DayZ-Editor/wiki/Home/) SOON
 * [Loot Editing](https://github.com/InclementDab/DayZ-Editor/wiki/Home/) SOON
 
