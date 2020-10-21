@@ -12,8 +12,8 @@ Please note, this is the first public build of the DayZ Editor, so please expect
 ### Mapping
 * [How to import mapping](https://github.com/InclementDab/DayZ-Editor/wiki/How-to-import-mapping)
 * [How to export mapping](https://github.com/InclementDab/DayZ-Editor/wiki/How-to-export-mapping)
-* [Brush Tool](https://github.com/InclementDab/DayZ-Editor/wiki/Home/) SOON
-* [Loot Editing](https://github.com/InclementDab/DayZ-Editor/wiki/Home/) SOON
+* [Brush Tool](https://github.com/InclementDab/DayZ-Editor/wiki/Brush-Tool)
+* [Loot Editing](https://github.com/InclementDab/DayZ-Editor/wiki/Loot-Editing)
 
 ### Modding
 * [DayZ Editor Scripts repository](https://github.com/InclementDab/DayZ-Editor/tree/master/DayZEditor)
