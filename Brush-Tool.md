@@ -19,8 +19,8 @@ You should have a `EditorBrushes.xml` file, this is the config file for the brus
 
 ## How to create your own Brush ? (or edit a already existing brush)
 
-Being redacted
+Planned
 
 ## How to use the Brush tool ?
 
-Being redacted
+Planned
