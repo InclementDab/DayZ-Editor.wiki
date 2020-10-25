@@ -1,6 +1,6 @@
-## How to go to your local player profile ?
+## How to go to your local player profile?
 
-Simultaneously press the **windows** key and the **R** key
+Simultaneously press the **Windows** key and the **R** key
 
 Write in the Execute tab `%localappdata%/DayZ` then press the **enter** key
 
@@ -16,10 +16,10 @@ You should have a `MapGroupProto.xml` file, this is the config file for the Buil
 
 ![in the editor folder](https://i.imgur.com/mBQyxg9.png)
 
-## How to create your own Loot Spawn ? (or edit a already existing brush)
+## How to create your own Loot Spawn?
 
-Planned
+Double click in the world to add a new loot spawn
 
-## How to use the Loot Editing tool ?
+## How to use the Loot Editing tool?
 
-Planned
+Upon leaving the loot editor (Escape) your clipboard will be populated with all of the positions of the loot spawns. You can use this data to add loot spawns to your mapgroupproto (eventually, this will be swapped out with automated XML exporting)
