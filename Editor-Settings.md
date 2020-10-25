@@ -2,12 +2,12 @@
 
 There are several settings you can change on the fly to control how the Editor handles certain functionalities.
 
-### To access these settings, go to the top bar and open Editor > Preferences (see below)
+**To access these settings, go to the top bar and open Editor > Preferences (see below)**
 
 ![Preferences](https://i.imgur.com/P0GqgqG.png)
 
 
-### Preferences Window
+## Preferences Window
 ![Preferences Window](https://i.imgur.com/TU4LkqM.png)
 
 **Log Level:** Sets the current logging level of the Editor (this is unused in Beta but will be activated on full release)
