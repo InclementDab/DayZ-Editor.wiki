@@ -36,6 +36,7 @@ All shortcuts are also denoted in-game when hovering over desired button. Or in 
 | Make Selection        | Click Object         |
 | Toggle Selection      | Ctrl + Click Object  |
 | Continuous Selection  | Shift + Click Object |
+| Add World Object | Shift + Middle Mouse |
 
 ### Interface Commands
 | Command      | Key         |
@@ -44,7 +45,6 @@ All shortcuts are also denoted in-game when hovering over desired button. Or in 
 | Toggle UI    | Y           |
 | Toggle Cursor | Space      |
 | Teleport Character | H     |
-| Add World Object | Shift + Middle Mouse|
 
 ### Movement Commands
 | Command | Key              |
