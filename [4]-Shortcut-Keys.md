@@ -44,6 +44,7 @@ All shortcuts are also denoted in-game when hovering over desired button. Or in 
 | Toggle UI    | Y           |
 | Toggle Cursor | Space      |
 | Teleport Character | H     |
+| Add World Object | Shift + Middle Mouse|
 
 ### Movement Commands
 | Command | Key              |
