@@ -23,6 +23,8 @@ All shortcuts are also denoted in-game when hovering over desired button. Or in 
 | Copy              | Ctrl + C |
 | Paste             | Ctrl + V |
 | Object Properties | Ctrl + T |
+| Lock              | L        |
+| Unlock            | Ctrl + L |
 
 ### Placement Commands
 | Command               | Key                  |
