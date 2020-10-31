@@ -41,6 +41,7 @@ All shortcuts are also denoted in-game when hovering over desired button. Or in 
 | Open Map     | M           |
 | Toggle UI    | Y           |
 | Toggle Cursor | Space      |
+| Teleport Character | H     |
 
 ### Movement Commands
 | Command | Key              |
