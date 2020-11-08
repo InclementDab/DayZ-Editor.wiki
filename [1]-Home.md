@@ -4,6 +4,8 @@ The DayZ Editor is a 3D Map editing tool. Designed for creating environments, pl
 
 Please note, this is the first public build of the DayZ Editor, so please expect some bugs and problems! If you experience any bugs or problems, please join our Discord and report them to us!
 
+Dayz Editor is a offline mod .. do not attempt to run on your server. Client Side Only.
+
 ### General Wiki
 * [Installing the mod](https://github.com/InclementDab/DayZ-Editor/wiki/Installing-the-mod)
 * [How to use the Editor](https://github.com/InclementDab/DayZ-Editor/wiki/How-to-use-the-Editor) (draft version, a polished page will be completed later)
