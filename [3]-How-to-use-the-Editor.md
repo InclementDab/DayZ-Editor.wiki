@@ -1,4 +1,5 @@
 # Getting Started
+**WARNING - DayZ Editor is to be ran offline, not on your server. Client Only**
 
 When loading the mod for the first time, you will be brought to the main loading screen, It is a little bit different than the normal DayZ loading screen. 
 
