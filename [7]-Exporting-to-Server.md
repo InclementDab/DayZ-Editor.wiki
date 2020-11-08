@@ -1,4 +1,4 @@
-## How to export mapping while in the game ?
+## How to Export from the Editor
 
 On the top left corner of your screen go to **File** > **Export** and then select the correct format you wish to export.
 
