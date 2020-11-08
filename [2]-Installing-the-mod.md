@@ -1,3 +1,5 @@
+**WARNING - DayZ Editor is only to be used offline, not a server mod**
+
 ## Downloading the mods
 
 All you have to do is to subscribe to the following mods from steam :
