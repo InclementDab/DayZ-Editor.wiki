@@ -1,18 +1,20 @@
 ## How to export mapping while in the game ?
 
-On the top left corner of your screen go to **file**, **exoirt** and then select the correct format you wish to export.
+On the top left corner of your screen go to **File** > **Export** and then select the correct format you wish to export.
 
 ![export tab](https://i.imgur.com/xkTfRZY.png)
 
-Then enter the name of your file (without the .format at the end as shown here) and click on **Export**.
+Then enter the name of your file and click on **Export**.
 
 ![exporting](https://i.imgur.com/Vuxcyem.png)
 
-And voilà here is your exported mapping ! Now you just need to find the file in your player profile.
+These files will export to your **DayZ Profiles** folder (as shown below)
 
 ![Finished exporting](https://i.imgur.com/isc6RcV.png)
 
-## How to go to your local player profile ?
+## How do I access my profiles folder?
+
+Your profiles folder can be defined in the launcher to a custom directory, but if you have not defined it, follow these steps:
 
 Simultaneously press the **windows** key and the **R** key
 
@@ -22,7 +24,7 @@ Write in the Execute tab `%localappdata%/DayZ` then press the **enter** key
 
 You should now have the file explorer open with this path `C:\Users\YourWindowsUserName\AppData\Local\DayZ`
 
-Go inside the "Editor" folder (if this folder doesn't exist, create it)
+Go inside the "Editor" folder
 
 ![player profile](https://i.imgur.com/6MBcXkG.png)
 
