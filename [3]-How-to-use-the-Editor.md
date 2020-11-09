@@ -54,7 +54,7 @@ The properties tab allows you to edit Translation, Rotation on all axis, and Sca
 ## Rotate objects
 Select the item you want to rotate, click the pink square for the item. Then hold shift key, and move mouse left and right.
 
-_You can also flip items sideways, and adjust angles left and right by adjust the position and orientation of the item in properties_
+_You can also flip items sideways, and adjust angles left and right by adjusting the position and orientation of the item in properties_
 
 ## Undo and Redo
 To undo, you can click the Undo or Redo buttons on the upper toolbar, Undo and Redo is useful for changing motions.
