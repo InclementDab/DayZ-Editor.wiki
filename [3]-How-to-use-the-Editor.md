@@ -1,16 +1,27 @@
 # Getting Started
 **WARNING - DayZ Editor is to be ran offline, not on your server. Client Only**
 
-When loading the mod for the first time, you will be brought to the main loading screen, It is a little bit different than the normal DayZ loading screen. 
+Start by selecting a Map, by Default Cheranrus. You can load other maps i.e. DeerIsle etc. in the list of mods it will allow you to make edits on any other map you have.
 
-Start by selecting a Map (A load button for existing maps that have been created via modding will be available soon)
+When loading the mod for the first time, you will be brought to the main loading screen, It is a little bit different than the normal DayZ loading screen. 
 
 The editor will spawn you in with your character, There will be an Overwhelming UI, but do not worry.
 
-By pressing “**Home**” on your keyboard, you will be brought away from your character.
+Your character will be below you .. scroll down with mouse to see it .. if you press ( home ) you will play as the character .. home again will remove your character view.
 
-The left side of the UI is the area that displays all the items and objects available in DayZ and other modded items that are buildable. 
+U can fly anywhere on the map, by pressing wsad .. or you can press M for map view, move map to where you want to go and press middle mouse button to be Teleported to that spot on the map, press esc and you will be back in the map view mode.
+ 
+To spawn your character to your new location .. left click on the map, press H
+
+The left side of the UI is the area that displays all the items and objects available in DayZ and other modded items that are buildable. (@BuilderItems) or any other mods you load before starting the editor.
+You can find items in the list .. say without needing the whole name, in Search.. type anything you are looking for ie cans, pipes, walls, rocks, land. It will then display anything with that in the name if the item.
+
 The right side of the screen displays items and objects that you have already placed.
+
+**Pro Tip** _- Items u place u can either lock one item to keep from bumping or accidently deleting, in the properties of the item. Or if you have many items you can select them all, ( left click and drag towards placed objects ) press L and they are locked temporarily._
+
+_( Warning Lock in stable build will still allow you to delete , even when locked. The Experimental build of DayZ editor locks it from being deleted.
+See #how-to-join in the [Dayz Editor Discord](https://discord.gg/mvHhRzgUAE) to see how to install exp build )_
 
 # Adding your first object
 
