@@ -14,7 +14,7 @@ U can fly anywhere on the map, by pressing wsad .. or you can press M for map vi
 To spawn your character to your new location .. left click on the map, press H
 
 The left side of the UI is the area that displays all the items and objects available in DayZ and other modded items that are buildable. (@BuilderItems) or any other mods you load before starting the editor.
-You can find items in the list .. say without needing the whole name, in Search.. type anything you are looking for ie cans, pipes, walls, rocks, land. It will then display anything with that in the name if the item.
+You can find items in the list .. say without needing the whole name, in Search.. type anything you are looking for ie cans, pipes, walls, rocks, land. It will then display anything with that word in the name that is available.
 
 The right side of the screen displays items and objects that you have already placed.
 
