@@ -1,5 +1,3 @@
-DayZ Editor by default uses .DZE format for the editor
-
 ![EXPORT files](https://i.imgur.com/sNyVuQo.jpg)
 ![IMPORT files](https://i.imgur.com/29TG3RD.jpg)
 
