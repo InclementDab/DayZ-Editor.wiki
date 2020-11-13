@@ -54,3 +54,8 @@ All shortcuts are also denoted in-game when hovering over desired button. Or in 
 | Fast speed    | SHIFT           |
 | Go up         | Q               |
 | Go down       | Z               |
+
+### Player TP to Camera Position
+| Command | Key              |
+|---------|------------------|
+| Teleport to cursor position     | HOME           |
