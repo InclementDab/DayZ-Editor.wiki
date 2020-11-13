@@ -1,7 +1,5 @@
 DayZ Editor by default uses .DZE format for the editor
 
-But wait, there is more ... export or import 
-
 ![EXPORT files](https://i.imgur.com/sNyVuQo.jpg)
 ![IMPORT files](https://i.imgur.com/29TG3RD.jpg)
 
