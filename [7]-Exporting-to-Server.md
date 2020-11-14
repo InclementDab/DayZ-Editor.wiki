@@ -1,4 +1,14 @@
-## How to Export from the Editor
+## DayZ Editor Loader
+We have a server side mod that will automatically load your *.dze files for you. 
+[DayZ Editor Loader](https://steamcommunity.com/sharedfiles/filedetails/?id=2276010135)
+ **_edit your startup/batch file add_** `-servermod=@DayZ Editor Loader`, no server key needed.
+
+Instructions:
+1) Load the mod on your server, this will generated a folder called "EditorFiles" in your Server Profile directory
+2) Drag your .dze files into this folder (you can find these in your profiles/Editor folder of your client when saving files)
+3) Run server!
+
+## Other ways to Export
 
 On the top left corner of your screen go to **File** > **Export** and then select the correct format you wish to export.
 
