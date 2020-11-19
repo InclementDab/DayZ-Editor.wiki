@@ -18,9 +18,9 @@ There are several settings you can change on the fly to control how the Editor h
 
 **Object View Distance:** Sets the game object view distance
 
-**Loot Spawns File:** Path to the MapGroupProto.xml used during loot spawn Editing
+**Loot Spawns File:** Path to the MapGroupProto.xml `%localappdata%/DayZ/Editor/` used during loot spawn Editing
 
-**Brush File:** Path to the EditorBrushes.xml used by the Brush Tool
+**Brush File:** Path to the EditorBrushes.xml `%localappdata%/DayZ/Editor/` used by the Brush Tool
 
 **Modal Dialogs:** When enabled, your camera and position will be locked while dialogs are open. (Disabling this is much more akin to COM style editing)
 
