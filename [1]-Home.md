@@ -8,7 +8,7 @@ Dayz Editor is an offline mod .. do not attempt to run on your server. Client Si
 
 ### General Wiki
 * [Installing the mod](https://github.com/InclementDab/DayZ-Editor/wiki/%5B2%5D-Installing-the-mod)
-* [How to use the Editor](https://github.com/InclementDab/DayZ-Editor/wiki/How-to-use-the-Editor) (draft version, a polished page will be completed later)
+* [How to use the Editor](https://github.com/InclementDab/DayZ-Editor/wiki/%5B3%5D-How-to-use-the-Editor) (draft version, a polished page will be completed later)
 * [Shortcut Keys](https://github.com/InclementDab/DayZ-Editor/wiki/%5B4%5D-Shortcut-Keys)
 
 ### Mapping
