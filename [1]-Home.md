@@ -13,7 +13,7 @@ Dayz Editor is an offline mod .. do not attempt to run on your server. Client Si
 
 ### Mapping
 * [How to import mapping](https://github.com/InclementDab/DayZ-Editor/wiki/%5B6%5D-Importing)
-* [How to export mapping](https://github.com/InclementDab/DayZ-Editor/wiki/How-to-export-mapping)
+* [How to export mapping](https://github.com/InclementDab/DayZ-Editor/wiki/%5B7%5D-Exporting-to-Server)
 * [Brush Tool](https://github.com/InclementDab/DayZ-Editor/wiki/Brush-Tool)
 * [Loot Editing](https://github.com/InclementDab/DayZ-Editor/wiki/Loot-Editing)
 
