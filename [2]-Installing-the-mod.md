@@ -14,7 +14,7 @@ All you have to do is to subscribe to the following mods from steam :
 ### 1. Launch the Official DayZ Launcher
 ![Launch the launcher](https://i.imgur.com/lN5Anly.jpg)
 ### 2. Enable the mods
-![enabling mods](https://i.imgur.com/si6LNGY.png)
+![enabling mods](https://i.imgur.com/TBkR0Hx.png)
 ### 3. Click on the "Play" button
 ![play button](https://i.imgur.com/FQ4tAjd.png)
 ### 5. Select the map
