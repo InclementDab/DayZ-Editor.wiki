@@ -4,9 +4,9 @@
 
 All you have to do is to subscribe to the following mods from steam :
 
-- [CF](https://steamcommunity.com/workshop/filedetails/?id=1559212036)
+- [CF](https://steamcommunity.com/workshop/filedetails/?id=1559212036) (required )
 - [DayZ Editor](https://steamcommunity.com/sharedfiles/filedetails/?id=2250764298)
-- [BuilderItems](https://steamcommunity.com/sharedfiles/filedetails/?id=1565871491&searchtext=builderitem) (recommended)
+- [BuilderItems](https://steamcommunity.com/sharedfiles/filedetails/?id=1565871491&searchtext=builderitem) (required)
 
 
 ## Getting in the Editor
