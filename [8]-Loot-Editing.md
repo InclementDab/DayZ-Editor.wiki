@@ -18,7 +18,7 @@ You should have a `MapGroupProto.xml` file, this is the config file for the Buil
 
 ## How to create your own Loot Spawn?
 
-In the Experimental DayZ Editor for DayZ 1.10 EXP, The buildings you want loot in... find the name of the building. Right click on building select properties will show the object name, then go to the list of building on the right side, search for the building, either part or all of the name.
+The buildings you want loot in... find the name of the building. Right click on building select properties will show the object name, then go to the list of building on the right side, search for the building, either part or all of the name.
 
 ![edit loot spawns](https://i.imgur.com/bHSdgXy.jpg)
 
