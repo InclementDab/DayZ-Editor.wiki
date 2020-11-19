@@ -7,7 +7,7 @@ Please note, this is the first public build of the DayZ Editor, so please expect
 Dayz Editor is an offline mod .. do not attempt to run on your server. Client Side Only.
 
 ### General Wiki
-* [Installing the mod](https://github.com/InclementDab/DayZ-Editor/wiki/Installing-the-mod)
+* [Installing the mod](https://github.com/InclementDab/DayZ-Editor/wiki/%5B2%5D-Installing-the-mod)
 * [How to use the Editor](https://github.com/InclementDab/DayZ-Editor/wiki/How-to-use-the-Editor) (draft version, a polished page will be completed later)
 * [Shortcut Keys](https://github.com/InclementDab/DayZ-Editor/wiki/%5B4%5D-Shortcut-Keys)
 
