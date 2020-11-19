@@ -4,7 +4,7 @@ Simultaneously press the **Windows** key and the **R** key
 
 Write in the Execute tab `%localappdata%/DayZ` then press the **enter** key
 
-![Execute tab](https://i.imgur.com/17Xe0Yw.png)
+![Execute tab](https://i.imgur.com/Ieddpgw.png)
 
 You should now have the file explorer open with this path `C:\Users\YourWindowsUserName\AppData\Local\DayZ`
 
