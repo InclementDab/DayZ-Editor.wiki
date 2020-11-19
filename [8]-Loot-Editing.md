@@ -24,7 +24,7 @@ In the Experimental DayZ Editor for DayZ 1.10 EXP, The buildings you want loot i
 
 Once you have found the correct building right click on it and select _**edit loot spawns**_. 
 
-You will then be teleported into the ocean with the building ( relax, its temporary ) At this point double click anywhere in or on the building you with to have loot spawn. ..moving the circle to exact spot you want.
+You will then be teleported into the ocean with the building (relax, its temporary) At this point double click anywhere in or on the building you with to have loot spawn. ..moving the circle to exact spot you want.
 
 ![loot positions](https://i.imgur.com/R9p5Mn1.jpg)
 
@@ -32,4 +32,4 @@ One circle for every possible loot spawn position. Once you are happy with spawn
 
 ## How to use the Loot Editing tool?
 
-Upon leaving the loot editor (Escape) your clipboard will be populated with all of the positions of the loot spawns. You can use this data to add loot spawns to your mapgroupproto (eventually, this will be swapped out with automated XML exporting)
+Upon leaving the loot editor `(Escape)` your clipboard will be populated with all of the positions of the loot spawns. You can use this data to add loot spawns to your mapgroupproto (eventually, this will be swapped out with automated XML exporting)
