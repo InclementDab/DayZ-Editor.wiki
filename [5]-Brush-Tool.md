@@ -74,7 +74,7 @@ copy the code from one of the others listed, if the object floats above the grou
 Adjust those values until you are happy with it, by saving the brush, open the editor, and testing the brush.
 If it needs more adjustment, open the file and test again.
 
-(Image Below Testing Brush)
+(Image Below Testing "Wrecks" Brush)
 
 ![Testing Brush Created](https://i.imgur.com/stwwpwb.png)
 
