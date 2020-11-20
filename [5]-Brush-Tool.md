@@ -42,3 +42,26 @@ Delete too much ? Edit the DZE file you created and remove the deleted items fro
 
 ## How to create your own Brush ? (or edit a already existing brush)
 
+Open your EditorBrushes.xml file in `(%localappdata%/DayZ/Editor)` with notepad or any text editor most of us use [NotePad++](https://notepad-plus-plus.org/)
+
+![notepad++ view of brushes](https://i.imgur.com/ry2ZZTT.png)
+
+From here the easiest way is to highlight and copy one of the existing brushes already there.
+Just space down a line, and paste below the other brush per example.
+
+![Copy and Paste Existing Brush](https://i.imgur.com/TumzLxC.png)
+
+Then in the entry you just copied and pasted, change the name to what ever you want the brush to be called.
+I have changed the name here to <Brush name="Wrecks"> 
+
+You can adjust the starting frequency and elevation `(zoffset)` of the brush items by adjusting the values.
+More or less, higher and lower.  
+
+Start Up Dayz Editor, place down a few items you want to be in your new brush, save the edit to a file (example brush_wrecks)
+
+Then go back to your Editor Files location `(%localappdata%/DayZ/Editor)` open the file brush_wrecks.dze in the file you will see the object names of each item you placed.
+
+![Object Names](https://i.imgur.com/WSmGhos.png)
+
+
+
