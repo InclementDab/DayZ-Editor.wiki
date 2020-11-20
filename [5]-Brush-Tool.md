@@ -59,9 +59,19 @@ More or less, higher and lower.
 
 Start Up Dayz Editor, place down a few items you want to be in your new brush, save the edit to a file (example brush_wrecks)
 
+![Editor Objects](https://i.imgur.com/T2m0kjR.png)
+
 Then go back to your Editor Files location `(%localappdata%/DayZ/Editor)` open the file brush_wrecks.dze in the file you will see the object names of each item you placed.
 
 ![Object Names](https://i.imgur.com/WSmGhos.png)
+
+Copy those names one by one, and replace them in the brush you copied. 
+
+![copy and paste](https://i.imgur.com/sFtw7TS.png)
+
+I added the `(frequency)` and `(zoffset)` at the end .. 
+copy the code from one of the others listed, if the object floats above the ground or sinks in.
+Adjust those values until you are happy with it, by saving the brush, open the editor, and testing the brush.
 
 
 
