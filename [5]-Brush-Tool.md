@@ -16,11 +16,29 @@ You should have a `EditorBrushes.xml` file, this is the config file for the brus
 
 ![in the editor folder](https://i.imgur.com/9W8EKlG.png)
 
+## How to use the Brush tool ?
+Open DayZ Editor ..at the top of the UI (user interface), left click on the `(pinus_young)` per example below.
+
+![DayZ Editor Tool Bar](https://i.imgur.com/5L6D3Sd.png)
+
+The `(pinus_young)` Highlights per pic below, left click the arrows right and left to choose the brush you want.
+Select `(Toggle Brush)` option.
+
+![Enable Brush](https://i.imgur.com/kWluZBN.png)
+
+It will then change to show radius and density, adjust both to your preferred amount of each.
+
+![Radius and Density](https://i.imgur.com/AYINNkD.png)
+
+Shown is variations of Brush radius circles, this is your brush area.
+
+![Brush Radius Example](https://i.imgur.com/cIsBju4.png) 
+
+If you want to remove the brush trees, or any map object. 
+
+Choose the `(Delete)` brush and and just move your brush around to delete.
+
+Delete too much ? Edit the DZE file you created and remove the deleted items from the bottom saved file.
 
 ## How to create your own Brush ? (or edit a already existing brush)
 
-Planned
-
-## How to use the Brush tool ?
-
-Planned
