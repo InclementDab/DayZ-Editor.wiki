@@ -72,6 +72,11 @@ Copy those names one by one, and replace them in the brush you copied.
 I added the `(frequency)` and `(zoffset)` at the end .. 
 copy the code from one of the others listed, if the object floats above the ground or sinks in.
 Adjust those values until you are happy with it, by saving the brush, open the editor, and testing the brush.
+If it needs more adjustment, open the file and test again.
+
+(Image Below Testing Brush)
+
+![Testing Brush Created](https://i.imgur.com/stwwpwb.png)
 
 
 
