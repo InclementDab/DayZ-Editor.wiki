@@ -16,7 +16,7 @@ Now as pictured , add a space above the text void main()
 
 Next copy and paste your the top portion of the init.c code that you exported from dayz editor, in that space you just created... (see image)
 
-![add objects](https://i.imgur.com/5mO5PUJ.png)
+![add objects](https://i.imgur.com/5oFHUCO.png)
 
 Ok .. now for the objects you placed on the map ..below void main (see image)
 
