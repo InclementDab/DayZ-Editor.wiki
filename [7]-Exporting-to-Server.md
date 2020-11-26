@@ -1,7 +1,7 @@
 ## DayZ Editor Loader
 We have a server side mod that will automatically load your *.dze files for you. 
 [DayZ Editor Loader](https://steamcommunity.com/sharedfiles/filedetails/?id=2276010135)
- **_edit your startup/batch file add_** `-servermod=@DayZ Editor Loader`, no server key needed.
+This runs now on both the server and client .. add the mod @dayz editor loader to your server startup ..  -mod=@CF;@Community-Online-Tools;@DayZ Editor Loader;@BuilderItems.... 
 
 Instructions:
 1) Load the mod on your server, this will generated a folder called "EditorFiles" in your Server Profile directory
