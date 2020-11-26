@@ -22,4 +22,17 @@ Ok .. now for the objects you placed on the map ..below void main (see image)
 
 ![adding objects](https://i.imgur.com/yuMuS13.png)
 
+Save the file and your done.. BUT, read on for loot in the buildings 
+
+One last thing to add .. this piece of code .. if you have buildings that you want to spawn loot after you add them to the init.c, you will need to add this and the remove the two // in front of it to this 
+GetCEApi().ExportProxyData(Vector(7500, GetGame().SurfaceY(7500, 7500), 7500), 20000); 
+Save the file, restart your server... `(see image)`
+
+![add to spawn loot](https://i.imgur.com/Wo5WxY8.png)
+
+Only run this one time for every map edit you add .. then put the // back and save the file and restart the server. Now all the buildings you added will spawn loot.
+
+BUT .. before you shut the server down , the server will create a new `mapgroupspos.xml` after the above command scours the init.c for new buildings and it will create it in `mpmissions\dayzOffline.chernarusplus\storage_1\export` or what ever map your running .. in the export folder you will see `mapgroupspos.xml` file, copy and paste that overwriting your old file in `mpmissions`
+
+Now if you have replaced the // to comment out the // GetCEApi().ExportProxyData(Vector(7500, GetGame().SurfaceY(7500, 7500), 7500), 20000);  you can save your init.c and restart server.
 
