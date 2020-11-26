@@ -1,9 +1,11 @@
 We strongly recommend you use notepad ++ to edit any game files.
 If you don't have it .. get it here [https://notepad-plus-plus.org/](https://notepad-plus-plus.org/)
 
-Adding your map edit via init.c is really pretty easy to do. See the step by step instructions below.
+Adding your map edit via init.c and have the buildings spawn loot, is really pretty easy to do. 
 
-Export your map edit to init.c give it a name.. then go to your `(%localappdata%/DayZ/Editor)`
+See the step by step instructions below.
+
+Open Dayz Editor, export your map edit to init.c give it a name.. then go to your `(%localappdata%/DayZ/Editor)`
 Open the file you just created .. then open your init.c in your `(\mpmissions\dayzOffline.chernarusplus)` folder.
 
 This is what it looks like before any changes
