@@ -36,5 +36,5 @@ Only run this one time for every map edit you add .. then put the // back and sa
 
 BUT .. before you shut the server down , the server will create a new `mapgroupspos.xml` after the above command scours the init.c for new buildings and it will create it in `mpmissions\dayzOffline.chernarusplus\storage_1\export` or what ever map your running .. in the export1 folder you will see `mapgroupspos.xml` file, copy and paste that overwriting your old file in `mpmissions`
 
-Now if you have replaced the // to comment out the // GetCEApi().ExportProxyData(Vector(7500, GetGame().SurfaceY(7500, 7500), 7500), 20000);  you can save your init.c and restart server.
+Now if you have replaced the `//` GetCEApi().ExportProxyData(Vector(7500, GetGame().SurfaceY(7500, 7500), 7500), 20000);  you can save your init.c and restart server.
 
