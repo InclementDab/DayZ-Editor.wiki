@@ -30,7 +30,7 @@ One last thing to add .. this piece of code .. if you have buildings that you wa
 GetCEApi().ExportProxyData(Vector(7500, GetGame().SurfaceY(7500, 7500), 7500), 20000); 
 Save the file, restart your server... `(see image)`
 
-![add to spawn loot](https://i.imgur.com/Wo5WxY8.png)
+![add to spawn loot](https://i.imgur.com/FEtUrd1.png)
 
 Only run this one time for every map edit you add .. then put the // back and save the file and restart the server. Now all the buildings you added will spawn loot.
 
