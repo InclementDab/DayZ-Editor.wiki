@@ -32,4 +32,7 @@ One circle for every possible loot spawn position. Once you are happy with spawn
 
 ## How to use the Loot Editing tool?
 
-Upon leaving the loot editor `(Escape)` your clipboard will be populated with all of the positions of the loot spawns. You can use this data to add loot spawns to your mapgroupproto (eventually, this will be swapped out with automated XML exporting)
+Upon leaving the loot editor `(Escape)` your clipboard will be populated with all of the positions of the loot spawns (For That Building).
+Open a new notepad ++ page and paste that building loot info into it, drop down a couple lines and paste in the next building you edit or add loot to.
+Has to be done one building at a time.. or you will loose the data from the last one.
+You can use this data to add loot spawns to your mapgroupproto.xml  (eventually, this will be swapped out with automated XML exporting)
