@@ -36,3 +36,19 @@ Upon leaving the loot editor `(Escape)` your clipboard will be populated with al
 Open a new notepad ++ page and paste that building loot info into it, drop down a couple lines and paste in the next building you edit or add loot to.
 Has to be done one building at a time.. or you will loose the data from the last one.
 You can use this data to add loot spawns to your mapgroupproto.xml  (eventually, this will be swapped out with automated XML exporting)
+
+## How to make loot spawn on your server ?
+
+Now that you have the new loot spawn positions, you will want loot spawning your server with map edits and the new loot locations. 
+
+There are two ways to do this, `(first)` = if your using our mod [Editor Loader](https://steamcommunity.com/sharedfiles/filedetails/?id=2276010135) you will need to add this code to your init.c located in mpmissions/dayzOffline.yourmapname.
+
+Open the file with notepad ++ go down the page to right below `//INIT ECONOMY` section `(see example)`
+
+![editor loader initc](https://i.imgur.com/udiAdTY.png)
+
+Now that you have added that and saved the file, restart your server.
+
+Go to `(storage_1)` inside the same mission folder, then `(export)` copy the mapgrouppos.xml it generates there .. replace it in your mission folder .. comment out //EditorLoaderModule.ExportLootData = true;
+
+Save file .. restart server .. and loot will start spawning in the buildings you added.
