@@ -52,3 +52,5 @@ Now that you have added that and saved the file, restart your server.
 Go to `(storage_1)` inside the same mission folder, then `(export)` copy the mapgrouppos.xml it generates there .. replace it in your mission folder .. comment out //EditorLoaderModule.ExportLootData = true;
 
 Save file .. restart server .. and loot will start spawning in the buildings you added.
+
+`(Second method)` if your adding map edits to init.c and _**not**_ using the editor loader mod see bottom of this page [How to add map edit to init.c](https://github.com/InclementDab/DayZ-Editor/wiki/How-to-add-map-edit-to-init.c)
