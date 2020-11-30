@@ -97,3 +97,7 @@ Allows editing of Time and Weathering of the Environment
 
 # Loading your map
 You can load and Edit any map available on steam or packed into a mod, just add the mod `(examples)` @deerisle, @exlusionzone, @Chiemsee, @namalsk whatever you wish .. @Cf,@dayzeditor,@builderitems,@yourmap then press play it will give you option of any map you have loaded when editor starts.
+
+![load map mod](https://i.imgur.com/H4Um9ad.png)
+
+![pick map](https://i.imgur.com/5ZKXfpi.png)
