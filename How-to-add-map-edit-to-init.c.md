@@ -22,7 +22,7 @@ Next copy and paste your the top portion of the init.c code that you exported fr
 
 Ok .. now for the objects you placed on the map ..below void main (see image)
 
-![adding objects](https://i.imgur.com/yuMuS13.png)
+![adding objects](https://i.imgur.com/xpe2bIi.png)
 
 Save the file and your done.. BUT, read on for loot in the buildings 
 
