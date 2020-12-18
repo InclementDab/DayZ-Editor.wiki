@@ -7,6 +7,23 @@ Instructions:
 2) Drag your .dze files into this folder (you can find these in your profiles/Editor folder of your client when saving files)
 3) Run server!
 
+**File Export Types**
+
+**init.c**
+> - Allows Object Placement
+> - Allows loot to be spawned
+> - Does not allow object deletion
+
+**DayZ Editor Loader** (*.DZE - DayZ Editor default)
+> - Allows Object placement
+> - Allows loot to be spawned
+> - Allows object deletion
+
+**VPP / Expansion**
+> - Allows Object placement
+> - Does not allow loot to be spawned
+> - Does not allow object deletion
+
 ## Other ways to Export
 
 On the top left corner of your screen go to **File** > **Export** and then select the correct format you wish to export.
