@@ -54,3 +54,9 @@ All shortcuts are also denoted in-game when hovering over desired button. Or in 
 | Fast speed    | SHIFT           |
 | Go up         | Q               |
 | Go down       | Z               |
+
+### Character Commands
+| Command | Key              |
+|---------|------------------|
+| Play as character   | HOME |
+| Back to Editor      | HOME |
