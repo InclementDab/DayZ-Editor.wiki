@@ -43,7 +43,7 @@ All shortcuts are also denoted in-game when hovering over desired button. Or in 
 |--------------|-------------|
 | Open Map     | M           |
 | Toggle UI    | Y           |
-| Toggle Cursor | Space      |
+| Toggle Cursor / Free Look  | Space Bar      |
 | Teleport Character | H     |
 
 ### Movement Commands
