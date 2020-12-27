@@ -1,6 +1,7 @@
 DayZ Editor features a ton of shortcuts to keep you moving quickly with whatever you are doing.
 
 All shortcuts are also denoted in-game when hovering over desired button. Or in the menu item (when applicable)
+
 Keys listed are for a QWERTY keyboard / US Standard
 
 ### File Commands
