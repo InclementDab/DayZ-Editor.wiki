@@ -53,4 +53,6 @@ Go to `(storage_1)` inside the same mission folder, then `(export)` copy the map
 
 Save file .. restart server .. and loot will start spawning in the buildings you added.
 
+If you are using Namalsk [Click Here for Picture](https://i.imgur.com/70NO7kD.png) on location to place //EditorLoaderModule.ExportLootData = true; for editor loader mod 
+
 `(Second method)` if your adding map edits to init.c and _**not**_ using the editor loader mod see bottom of this page [How to add map edit to init.c](https://github.com/InclementDab/DayZ-Editor/wiki/How-to-add-map-edit-to-init.c)
