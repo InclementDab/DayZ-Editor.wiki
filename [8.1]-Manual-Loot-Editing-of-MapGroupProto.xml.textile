@@ -1,0 +1,80 @@
+*[8.1] Manual Loot Editing of MapGroupProto.xml*
+
+The CE (central economy) of the game is a pretty complex beast. It handles all spawning of items, vehicles, animals and zombies.
+The mapgroupproto.xml contains all the information for loot spawns globally. This means every individual building of the same name uses the exact same tables for loot. The one exception of this is the AreaFlagsMap. The AreaFlagsMap is an overlay on the map that determines the tiers of loot that is being spawned. The basic loot tables are set up for every building through usages, they then get filtered down in to more specific loot through categories, and tags. Then finally the location of the building is used to determine the Tier of loot spawned through the AreaFlagsMap.
+
+*Group:*
+This is simply the class name of the building/object. Though it also has a lootmax value for the whole building/object.
+Whatever this lootmax is set to will not allow anymore than that number of spawns throughout all loot points for that building. Even if containers have higher numbers the max allowed will not change.
+
+*Usage:*
+All items in the types.xml are assigned with usage(s). All items under the same usage make a loot table the CE uses to select items to spawn. Only items under this usage can be spawned. This is the most broad loot table the CE uses. The other values used in containers, categories and tags will allow you to fine tune the loot spawns for every type of object. You can define a single, or multiple usages depending on the loot you want to spawn.
+
+As an example. 
+!https://imgur.com/BUsuMXf.png!
+
+There are 5 usages listed. This setup will allow for very diverse loot tables. But remember, usages are the most broad ranges of loot tables. And you should be fine tuning the loot by setting up container(s) category(s), and tag(s).
+
+Usage names: As seen inside xmls.
+!https://imgur.com/8BHfund.png!
+
+*Container:* (Not to be confused with the category, containers. )
+This does not change the spawn location for any item, or change what items are spawned. Its just a way to organize the loot spawns into easily understandable groups, and defines how many lootpoints "lootmax" can be populated for that specific container at anytime per building. All groups of loot points start with a container. 
+
+As an example. 
+!https://imgur.com/xB77Dwm.png!
+
+This shed only has a container for "lootfloor" and a loot max of 2. The name of the container can make it easier to know what types of loot and general locations of the loot points. If you were to change the "lootmax" to 4, this would allow up to 4 spawned items to be present at anytime.
+
+
+*Tags:*
+Many items in the types.xml is assigned to a tag. These tags are used to further limit the types of loot that spawns. Most if not all shoes and boots have the tag for floor. Most ammo boxes have the tag for shelves. You can list any number of these tags under any container. 
+
+As an example. ()
+
+All loot points listed under tag(s) will // todo rest of this
+
+Tag names: As seen inside xmls.
+!https://imgur.com/QhS1VCC.png!
+
+
+*Categories:* 
+These are pretty self explanatory. The values listed in cfglimitsdefinition.xml define the loot tables that are used to spawn loot under that specific container. Each item in the types.xml is assigned to a category depending on the type of item. You can list any number of these categories under any container to diversify loot, or force only a single category of items to spawn like weapons, or food. 
+
+As an example. 
+!https://imgur.com/0OLCodP.png!
+
+All loot points listed under the category have chances to spawn every item assigned with tools, containers, clothes. 
+Each individual building will have different tiers of loot, this depends on the AreaFlagsMap and where each building is located on the map. 
+
+Category names: As seen inside xmls.
+!https://imgur.com/0vDd65u.png!
+
+//todo
+Create a new mapgroup for a random object that doesn't have one set up. place one in all 4 tiers, and show the loot that spawns with each one. Simple 6 spawn points should show good results.
+//
+*Example adding spawns to objects that don't have loot points.*
+
+I have set up a basic object spawn and added loot spawns to it. Double clicking will add a loot point. This is how it looks after adding loot spawns inside the Editor.
+
+!https://imgur.com/s1QcaIE.png!
+
+Open your servers Mapgroupproto.XML file, and at the bottom of the file paste in the data that was copied to your clipboard. It will look like this.
+
+!https://imgur.com/pbnFySW.png!
+
+When you paste the information that was copied to your clipboard, you will see a very similar setup no matter the object you're setting up, or changing. Remove any doubled points you might have accidentally added. Change/remove/add any Usages you want the object to have. For now you don't need to change the lootmax, but i did because i want all 6 points to be allowed to spawn items.
+!https://imgur.com/0jcTrRM.png!
+
+At this point the spawns should be working, but they will have very diverse loot types being spawned. To filter down the items you will need to group any loot points into smaller containers, and add categories and tags. Your edited object can have as much diversity of loot as you want. But I am attempting to limit the loot down as much as possible so I can show the difference between the 4 Tiers in the AreaFlagsMap.
+
+!https://imgur.com/ZAVVSHh.png!
+
+After you're done making changes, save the file. Go into your server init.c and add or re-enable the export function. (Add link to exporting data) Then save and start the server. Allow your server to run until you see the "[CE][MapExport] :: entity found:39234, entity valid:11758, types total:344... took 18 sec". You can now shut the server down, and find the new exported mapgrouppos. Copy that file and go back to your mission files folder where the original mapgrouppos.xml. Paste your exported file in and overwrite the old one.
+
+//todo continue showing changes depending on Tiers.
+// add explanations of each usage/category/tag.. maybe screen shotting them wasnt the way to go
+// anything else that comes to mind
+
+
+
