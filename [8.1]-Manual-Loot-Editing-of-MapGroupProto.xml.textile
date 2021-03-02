@@ -1,5 +1,3 @@
-*[8.1] Manual Loot Editing of MapGroupProto.xml*
-
 The CE (central economy) of the game is a pretty complex beast. It handles all spawning of items, vehicles, animals and zombies.
 The mapgroupproto.xml contains all the information for loot spawns globally. This means every individual building of the same name uses the exact same tables for loot. The one exception of this is the AreaFlagsMap. The AreaFlagsMap is an overlay on the map that determines the tiers of loot that is being spawned. The basic loot tables are set up for every building through usages, they then get filtered down in to more specific loot through categories, and tags. Then finally the location of the building is used to determine the Tier of loot spawned through the AreaFlagsMap.
 
