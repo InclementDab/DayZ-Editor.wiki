@@ -46,7 +46,7 @@ Keys listed are for a QWERTY keyboard / US Standard
 | Open Map     | M           |
 | Toggle UI    | Y           |
 | Toggle Cursor / Free Look  | Space Bar      |
-| Teleport Character | H     |
+| Teleport Character | T     |
 
 ### Movement Commands
 | Command | Key              |
