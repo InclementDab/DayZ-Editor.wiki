@@ -1,61 +1,31 @@
-## How to go to your local player profile ?
-
-Simultaneously press the **windows** key and the **R** key
-
-Write in the Execute tab `%localappdata%/DayZ` then press the **enter** key
-
-![Execute tab](https://i.imgur.com/17Xe0Yw.png)
-
-You should now have the file explorer open with this path `C:\Users\YourWindowsUserName\AppData\Local\DayZ`
-
-Go inside the "Editor" folder (if this folder doesn't exist, create it)
-
-![player profile](https://i.imgur.com/6MBcXkG.png)
-
-You should have a `EditorBrushes.xml` file, this is the config file for the brushes as you probably have already guessed !
-
-![in the editor folder](https://i.imgur.com/9W8EKlG.png)
-
 ## How to use the Brush tool ?
-Open DayZ Editor ..at the top of the UI (user interface), left click on the `(pinus_young)` per example below.
+The Brush tool is located near the top of the UI (user interface). Left click on the `(pinus_young)`.
 
 ![DayZ Editor Tool Bar](https://i.imgur.com/5L6D3Sd.png)
 
-The `(pinus_young)` Highlights per pic below, left click the arrows right and left to choose the brush you want.
-Select `(Toggle Brush)` option.
+The `(pinus_young)` Highlights, now left click the arrows right or left to choose the brush you want to use.
 
 ![Enable Brush](https://i.imgur.com/kWluZBN.png)
 
-It will then change to show radius and density, adjust both to your preferred amount of each.
+Once toggled on radius and density options will appear. And a green circular tool will replace your mouse cursor.
 
 ![Radius and Density](https://i.imgur.com/AYINNkD.png)
 
-Shown is variations of Brush radius circles, this is your brush area.
-
-![Brush Radius Example](https://i.imgur.com/cIsBju4.png) 
-
 If you want to remove the brush trees, or any map object. 
 
-Choose the `(Delete)` brush and and just move your brush around to delete.
+Choose the `(Delete)` brush to delete objects.
 
-Delete too much ? Edit the DZE file you created and remove the deleted items from the bottom saved file.
+If you have saved accidentally deleted objects. Open the .dze file in a text editor, then remove all deleted objects inside the Deleted Objects section of the file.
 
 ## How to create your own Brush ? (or edit a already existing brush)
 
-Open your EditorBrushes.xml file in `(%localappdata%/DayZ/Editor)` with notepad or any text editor most of us use [NotePad++](https://notepad-plus-plus.org/)
+Open your EditorBrushes.xml file in `(%localappdata%/DayZ/Editor)` with notepad or any text editor.
 
-![notepad++ view of brushes](https://i.imgur.com/ry2ZZTT.png)
-
-From here the easiest way is to highlight and copy one of the existing brushes already there.
-Just space down a line, and paste below the other brush per example.
-
-![Copy and Paste Existing Brush](https://i.imgur.com/TumzLxC.png)
+From here the easiest way is to highlight and copy paste one of the existing brushes already there.
 
 Then in the entry you just copied and pasted, change the name to what ever you want the brush to be called.
-I have changed the name here to <Brush name="Wrecks"> 
 
-You can adjust the starting frequency and elevation `(zoffset)` of the brush items by adjusting the values.
-More or less, higher and lower.  
+You can adjust the starting frequency and elevation `(zoffset)` of the brush items by adjusting the values.  
 
 Start Up Dayz Editor, place down a few items you want to be in your new brush, save the edit to a file (example brush_wrecks)
 
@@ -66,13 +36,11 @@ Then go back to your Editor Files location `(%localappdata%/DayZ/Editor)` open t
 ![Object Names](https://i.imgur.com/WSmGhos.png)
 
 Copy those names one by one, and replace them in the brush you copied. 
-
+I added the `(frequency)` and `(zoffset)` at the end. 
 ![copy and paste](https://i.imgur.com/sFtw7TS.png)
 
-I added the `(frequency)` and `(zoffset)` at the end .. 
-copy the code from one of the others listed, if the object floats above the ground or sinks in.
-Adjust those values until you are happy with it, by saving the brush, open the editor, and testing the brush.
-If it needs more adjustment, open the file and test again.
+Adjust those values until you are happy with it by saving the brush. Open the editor and test the brush.
+If it needs more adjustments. Open the file and test again.
 
 (Image Below Testing "Wrecks" Brush)
 
