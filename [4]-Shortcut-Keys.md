@@ -1,4 +1,5 @@
-DayZ Editor features a ton of shortcuts to keep you moving quickly with whatever you are doing.
+
+DayZ Editor features many shortcuts to speed up your building process.
 
 All shortcuts are also denoted in-game when hovering over desired button. Or in the menu item (when applicable)
 
@@ -48,7 +49,7 @@ Keys listed are for a QWERTY keyboard / US Standard
 | Toggle Cursor / Free Look  | Space Bar      |
 | Teleport Character | T     |
 
-### Movement Commands
+### Camera Commands
 | Command | Key              |
 |---------|------------------|
 | Teleport to cursor position     | Middle mouse           |
@@ -56,6 +57,13 @@ Keys listed are for a QWERTY keyboard / US Standard
 | Fast speed    | SHIFT           |
 | Go up         | Q               |
 | Go down       | Z               |
+
+### Cinematic Camera
+| Command | Key              |
+|---------|------------------|
+|     |           |
+|     |           |
+|     |           |
 
 ### Character Commands
 | Command | Key              |
