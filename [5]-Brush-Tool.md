@@ -36,7 +36,8 @@ Then go back to your Editor Files location `(%localappdata%/DayZ/Editor)` open t
 ![Object Names](https://i.imgur.com/WSmGhos.png)
 
 Copy those names one by one, and replace them in the brush you copied. 
-I added the `(frequency)` and `(zoffset)` at the end. 
+I added the `(frequency)` and `(zoffset)` at the end.
+
 ![copy and paste](https://i.imgur.com/sFtw7TS.png)
 
 Adjust those values until you are happy with it by saving the brush. Open the editor and test the brush.
