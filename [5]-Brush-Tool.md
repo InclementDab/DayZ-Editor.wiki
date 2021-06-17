@@ -21,31 +21,30 @@ If you have saved accidentally deleted objects. Open the .dze file in a text edi
 
 Open your EditorBrushes.xml file in `(%localappdata%/DayZ/Editor)` with notepad or any text editor.
 
-From here the easiest way is to highlight and copy paste one of the existing brushes already there.
+From here the easiest way is to highlight and copy paste one of the existing brushes.
 
 Then in the entry you just copied and pasted, change the name to what ever you want the brush to be called.
 
-You can adjust the starting frequency and elevation `(zoffset)` of the brush items by adjusting the values.  
+You can adjust the starting frequency and elevation `(zoffset)` of the brush items by adjusting the values. Values too low, or too far into the negatives may put the object under the map.
 
-Start Up Dayz Editor, place down a few items you want to be in your new brush, save the edit to a file (example brush_wrecks)
+Start Dayz Editor, place down a few items you want to be in your new brush. Then save the edit to a file (example Wood_debris)
 
-![Editor Objects](https://i.imgur.com/T2m0kjR.png)
+![Editor Objects](https://i.imgur.com/A2aLjh8.png)
 
-Then go back to your Editor Files location `(%localappdata%/DayZ/Editor)` open the file brush_wrecks.dze in the file you will see the object names of each item you placed.
+Then go back to your Editor Files location `(%localappdata%/DayZ/Editor)` open the file Wood_debris.dze in the file you will see the object names of each item you placed.
 
-![Object Names](https://i.imgur.com/WSmGhos.png)
+![Object Names](https://i.imgur.com/Esc7dQT.png) 
 
-Copy those names one by one, and replace them in the brush you copied. 
+Copy the class names one by one, and replace them in the brush you copied.
 I added the `(frequency)` and `(zoffset)` at the end.
 
-![copy and paste](https://i.imgur.com/sFtw7TS.png)
+![copy and paste](https://i.imgur.com/QtmeDR2.png)
 
-Adjust those values until you are happy with it by saving the brush. Open the editor and test the brush.
-If it needs more adjustments. Open the file and test again.
+Adjust any values until you are happy with it by saving the brush. Open the editor and test the brush.
+If it needs more adjustments. Make any edits to the brush then use Editor > Reload Brushes.
 
-(Image Below Testing "Wrecks" Brush)
+(Image Below Testing "Wood_debris" Brush)
 
-![Testing Brush Created](https://i.imgur.com/stwwpwb.png)
+![Testing Brush Created](https://cdn.discordapp.com/attachments/772998806694395934/850651402715791370/20210605011931_1.jpg)
 
-
-
+The DayZ Editor Discord has a channel specifically used to share brushes with others in the community. Share-Brushes Channel. https://discord.gg/BAYvqPTmwA) 
