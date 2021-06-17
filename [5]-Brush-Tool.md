@@ -43,7 +43,7 @@ I added the `(frequency)` and `(zoffset)` at the end.
 Adjust any values until you are happy with it by saving the brush. Open the editor and test the brush.
 If it needs more adjustments. Make any edits to the brush then use Editor > Reload Brushes.
 
-(Image Below Testing "Wood_debris" Brush)
+(Image Below Testing "Wood_debris" Brush. (by Boba Fetish - Wood Debris.))
 
 ![Testing Brush Created](https://cdn.discordapp.com/attachments/772998806694395934/850651402715791370/20210605011931_1.jpg)
 
