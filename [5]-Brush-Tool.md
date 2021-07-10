@@ -1,21 +1,19 @@
 ## How to use the Brush tool ?
 The Brush tool is located near the top of the UI (user interface). Left click on the `(pinus_young)`.
 
-![DayZ Editor Tool Bar](https://i.imgur.com/5L6D3Sd.png)
+![DayZ Editor Tool Bar](https://cdn.discordapp.com/attachments/863178638216134676/863262844757344306/unknown.png)
 
 The `(pinus_young)` Highlights, now left click the arrows right or left to choose the brush you want to use.
 
-![Enable Brush](https://i.imgur.com/kWluZBN.png)
-
 Once toggled on radius and density options will appear. And a green circular tool will replace your mouse cursor.
 
-![Radius and Density](https://i.imgur.com/AYINNkD.png)
+![Radius and Density](https://cdn.discordapp.com/attachments/863178638216134676/863263195556479006/unknown.png)
 
 If you want to remove the brush trees, or any map object. 
 
 Choose the `(Delete)` brush to delete objects.
 
-If you have saved accidentally deleted objects. Open the .dze file in a text editor, then remove all deleted objects inside the Deleted Objects section of the file.
+If you have accidentally deleted objects. The Undo and Redo shortcuts work with deletions. Alternatively you can open the .dze file in a text editor, then remove all deleted objects inside the Deleted Objects section of the file.
 
 ## How to create your own Brush ? (or edit a already existing brush)
 
