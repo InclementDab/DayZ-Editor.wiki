@@ -28,7 +28,7 @@ BuilderLoader allows for easy loading from init.c on servers without modifying m
 ## Getting in the Editor
 
 ### 1. Launch the Official DayZ Launcher.
-![Launch the launcher](https://i.imgur.com/lN5Anly.jpg)
+![Launch the launcher](https://cdn.discordapp.com/attachments/863178638216134676/863256582997147658/unknown.png)
 ### 2. Enable the mods.
 ![enabling mods](https://i.imgur.com/TBkR0Hx.png)
 ### 3. Click on the "Play" button.
@@ -39,4 +39,4 @@ BuilderLoader allows for easy loading from init.c on servers without modifying m
 
 **Then select the map** you want to play on and click "Select".
 
-![Select the map](https://i.imgur.com/liOp14K.png)
+![Select the map](https://cdn.discordapp.com/attachments/863178638216134676/863261650681069617/unknown.png)
