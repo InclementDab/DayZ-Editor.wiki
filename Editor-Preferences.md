@@ -9,7 +9,7 @@ Settings are now saved when settings windows are closed!
 ## Preferences Window
 
 
-General.
+### General.
 
 ![Preferences](https://cdn.discordapp.com/attachments/863178638216134676/863653387639848980/unknown.png)
 
@@ -25,16 +25,19 @@ General.
 
 **Show Bounding Boxes:** Shows / Hides bounding boxes on selected objects.
 
+***
 
-
-Camera.
+### Camera.
 
 ![Preferences](https://cdn.discordapp.com/attachments/863178638216134676/863653548214321173/unknown.png)
 
-**Camera Speed:** Changes Cameras movement speed. 
+**Camera Speed:** 
 
+Changes Cameras movement speed. 
 
-Markers settings.
+***
+
+### Markers settings.
 
 ![Preferences](https://cdn.discordapp.com/attachments/863178638216134676/863653718205661214/unknown.png)
 
@@ -44,8 +47,9 @@ Markers settings.
 
 **Marker Color:** Sets the markers color.
 
+***
 
-Brushes.
+### Brushes.
 
 ![Preferences](https://cdn.discordapp.com/attachments/863178638216134676/863653841669062676/unknown.png)
 
@@ -55,8 +59,9 @@ Brushes.
 
 **Show List Items:**
 
+***
 
-Themes.
+### Themes.
 
 ![Preferences](https://cdn.discordapp.com/attachments/863178638216134676/863654251636588544/unknown.png)
 
@@ -64,8 +69,9 @@ Themes.
 
 **Highlight:** Set color when highlighting items and markers.
 
+***
 
-Advanced Settings
+### Advanced Settings
 
 ![Preferences](https://cdn.discordapp.com/attachments/863178638216134676/863654394763280405/unknown.png)
 
@@ -82,3 +88,5 @@ Disable World Cache
 High Precision Collision
 
 **Debug Mode:** Internal use debug mode
+
+***
