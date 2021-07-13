@@ -57,7 +57,7 @@ Changes Cameras movement speed.
 
 **Show Object Markers:** Shows / Hides object markers.
 
-**Show List Items:**
+**Show List Items:** Enables adding brushed objects to the placements list.
 
 ***
 
@@ -81,11 +81,11 @@ Changes Cameras movement speed.
 
 **Show Bounding Boxes:** Shows / Hides bounding boxes on selected objects
 
-Preload Objects
+**Preload Objects:**
 
-Disable World Cache
+**Disable World Cache:**
 
-High Precision Collision
+**High Precision:** Collision Experimental feature that makes collision very precise.
 
 **Debug Mode:** Internal use debug mode
 
