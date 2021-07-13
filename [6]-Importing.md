@@ -1,16 +1,10 @@
 ## How to go to your local player profile ?
 
-Write in the Execute tab `Documents\DayZ\Editor`.
+Open this location `Documents\DayZ\Editor`.
 
-![Execute tab](https://i.imgur.com/17Xe0Yw.png)
+![Editor Folder](https://i.imgur.com/17Xe0Yw.png)
 
-You should now have the file explorer open with this path `Documents\DayZ\Editor`
-
-Go inside the "Editor" folder (if this folder doesn't exist, create it)
-
-![player profile](https://i.imgur.com/6MBcXkG.png)
-
-This is where you want to drop your mapping to later edit. This "Editor" folder is also the place where the Brush and Building Loot are configured but also where you exported mapping will be !
+This is where you want to drop your mapping to later edit. This "Editor" folder is also the place where the Brush and Building Loot are configured but also where you import from, and exported mapping will be!
 
 ![in the editor folder](https://i.imgur.com/Xy3UVyb.png)
 
