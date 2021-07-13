@@ -61,7 +61,7 @@ Keys listed are for a QWERTY keyboard / US Standard
 ### Cinematic Camera
 | Command | Key              |
 |---------|------------------|
-|     |           |
+| Add Node   | P  |
 |     |           |
 |     |           |
 
