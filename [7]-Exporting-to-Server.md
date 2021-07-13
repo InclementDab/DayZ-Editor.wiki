@@ -23,7 +23,7 @@ Instructions:
 > - Does not allow loot to be spawned
 > - Does not allow object deletion
 
-## Other ways to Export
+## Other ways to Export.
 
 On the top left corner of your screen go to **File** > **Export** and then select the correct format you wish to export.
 
@@ -39,18 +39,18 @@ These files will export to your **DayZ Documents** folder.
 
 Your profiles folder can be defined in the launcher to a custom directory, but if you have not defined it, follow these steps:
 
-Simultaneously press the **windows** key and the **R** key
+Simultaneously press the **windows** key and the **R** key.
 
-Write in the Execute tab `%userprofile%\Documents\DayZ\` then press the **enter** key
+Write in the Execute tab `%userprofile%\Documents\DayZ\` then press the **enter** key.
 
 ![Execute tab](https://cdn.discordapp.com/attachments/863178638216134676/864327372211355708/unknown.png)
 
 You should now have the file explorer open with this path `C:\Users\YourPCAccountName\Documents\DayZ`
 
-Go inside the "Editor" folder
+Go inside the "Editor" folder.
 
 ![player profile](https://cdn.discordapp.com/attachments/863178638216134676/864314695054000128/unknown.png)
 
-Your exported mapping should be inside this folder among other files like the EditorBrush.xml for example.
+Your exported mapping should be inside this folder among other files like the EditorBrush.xml.
 
 ![in the editor folder](https://cdn.discordapp.com/attachments/863178638216134676/864315429568643102/unknown.png)
