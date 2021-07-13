@@ -4,7 +4,7 @@ Write in the Execute tab `Documents\DayZ\Editor`.
 
 ![Execute tab](https://i.imgur.com/17Xe0Yw.png)
 
-You should now have the file explorer open with this path `C:\Users\YourWindowsUserName\AppData\Local\DayZ`
+You should now have the file explorer open with this path `Documents\DayZ\Editor`
 
 Go inside the "Editor" folder (if this folder doesn't exist, create it)
 
