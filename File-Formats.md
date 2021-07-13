@@ -1,7 +1,3 @@
-![EXPORT files](https://i.imgur.com/sNyVuQo.jpg)
-![IMPORT files](https://i.imgur.com/29TG3RD.jpg)
-
-
 **DayZ Editor (.dze)**
 
 This is the main file format of the DayZ Editor. Use this for saving / loading your files
