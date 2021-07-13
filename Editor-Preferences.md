@@ -53,7 +53,7 @@ Changes Cameras movement speed.
 
 ![Preferences](https://cdn.discordapp.com/attachments/863178638216134676/863653841669062676/unknown.png)
 
-**Brush File:** Path to the EditorBrushes.xml `%localappdata%/DayZ/Editor/` used by the Brush Tool.
+**Brush File:** Path to the EditorBrushes.xml `Documents\DayZ\Editor` used by the Brush Tool.
 
 **Show Object Markers:** Shows / Hides object markers.
 
@@ -75,17 +75,17 @@ Changes Cameras movement speed.
 
 ![Preferences](https://cdn.discordapp.com/attachments/863178638216134676/863654394763280405/unknown.png)
 
-**Loot Spawns File:** Path to the MapGroupProto.xml `%localappdata%/DayZ/Editor/` used during loot spawn Editing
+**Loot Spawns File:** Path to the MapGroupProto.xml `Documents\DayZ\Editor` used during loot spawn Editing
 
 **Modal Dialogs:** When enabled, your camera and position will be locked while dialogs are open. (Disabling this is much more akin to COM style editing)
 
 **Show Bounding Boxes:** Shows / Hides bounding boxes on selected objects
 
-**Preload Objects:**
+**Preload Objects:** Loads Objects before the Editor is finished loading the map.
 
-**Disable World Cache:**
+**Disable World Cache:** Disables 
 
-**High Precision:** Collision Experimental feature that makes collision very precise.
+**High Precision Collision:** Experimental feature that makes collision very precise.
 
 **Debug Mode:** Internal use debug mode
 
