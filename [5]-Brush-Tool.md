@@ -17,7 +17,7 @@ If you have accidentally deleted objects. The Undo and Redo shortcuts work with 
 
 ## How to create your own Brush ? (or edit a already existing brush)
 
-Open your EditorBrushes.xml file in `(%localappdata%/DayZ/Editor)` with notepad or any text editor.
+Open your EditorBrushes.xml file in `(Documents\DayZ\Editor)` with notepad or any text editor.
 
 From here the easiest way is to highlight and copy paste one of the existing brushes.
 
@@ -29,7 +29,7 @@ Start Dayz Editor, place down a few items you want to be in your new brush. Then
 
 ![Editor Objects](https://i.imgur.com/A2aLjh8.png)
 
-Then go back to your Editor Files location `(%localappdata%/DayZ/Editor)` open the file Wood_debris.dze in the file you will see the object names of each item you placed.
+Then go back to your Editor Files location `(Documents\DayZ\Editor)` open the file Wood_debris.dze in the file you will see the object names of each item you placed.
 
 ![Object Names](https://i.imgur.com/Esc7dQT.png) 
 
