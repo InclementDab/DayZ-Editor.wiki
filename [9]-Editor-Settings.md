@@ -1,5 +1,3 @@
-## Editor Settings
-
 There are several settings you can change on the fly to control how the Editor handles certain functionalities. 
 Settings are now saved when settings windows are closed!
 
