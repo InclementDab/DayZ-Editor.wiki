@@ -4,7 +4,7 @@
 
 All you have to do is to subscribe to the following mods on the Steam Workshop :
 
-- [Dabs Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=) `(required)`
+- [Dabs Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2545327648) `(required)`
 - [CF](https://steamcommunity.com/workshop/filedetails/?id=1559212036) `(required)`
 - [DayZ Editor](https://steamcommunity.com/sharedfiles/filedetails/?id=2250764298)
 - [BuilderItems](https://steamcommunity.com/sharedfiles/filedetails/?id=1565871491&searchtext=builderitem) `(required)`
