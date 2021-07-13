@@ -1,8 +1,6 @@
 ## How to go to your local player profile ?
 
-Simultaneously press the **windows** key and the **R** key
-
-Write in the Execute tab `%localappdata%/DayZ` then press the **enter** key
+Write in the Execute tab `Documents\DayZ\Editor`.
 
 ![Execute tab](https://i.imgur.com/17Xe0Yw.png)
 
