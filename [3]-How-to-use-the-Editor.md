@@ -18,8 +18,6 @@ The right side of the screen displays items and objects that you have already pl
 
 **Pro Tip** _- Objects placed can be locked to keep from bumping or accidently deleting. Pressing L will lock any selected object(s) temporarily._
 
-# Adding your first object
-
 ## Magnet mode
 Toggeling Magnet Mode (CTRL+1). changes how objects are placed. When normally placing objects they will be level no matter what surface they're being placed on. With Magnet Mode on objects will automatically rotate its X and Z axis to lay flat on the terrain.  
 
