@@ -1,10 +1,9 @@
 ## DayZ Editor Loader a mod that will automatically load *.dze files on server start. 
-[DayZ Editor Loader](https://steamcommunity.com/sharedfiles/filedetails/?id=2276010135)
- can be a server sided mod only if you do not have any baked map deletions. Baked objects are any objects on the map that were placed by the Maps creators. Add the mod @dayz editor loader to your server startup. Be sure you have the required mods installed aswell -mod=@CF;@DayZ Editor Loader;@BuilderItems ect.
+### [DayZ Editor Loader](https://steamcommunity.com/sharedfiles/filedetails/?id=2276010135) can be a server sided mod only if you do not have any baked map deletions. Baked objects are any objects on the map that were placed by the Maps creators. Add the mod @dayz editor loader to your server startup. Be sure you have the required mods installed aswell "-mod=@CF;@DayZ Editor Loader;@BuilderItems" ect.
 
 Instructions:
-1) Load the mod on your server, this will generated a folder called "EditorFiles" in your Server Profile directory
-2) Drag your .dze files into this folder (you can find them in your profiles/Editor folder of your client when saving files with DayZ Editor.)
+1) Load the mod on your server, this will generated a folder called "EditorFiles" in your Server Profile directory.
+2) Drag your .dze files into this folder. (You can find them in your Documents\DayZ\Editor folder when saving files with DayZ Editor.)
 3) Run server!
 
 **File Export Types**
