@@ -30,12 +30,12 @@ BuilderLoader allows for easy loading from init.c on servers without modifying m
 ### 1. Launch the Official DayZ Launcher.
 ![Launch the launcher](https://cdn.discordapp.com/attachments/863178638216134676/863256582997147658/unknown.png)
 ### 2. Enable the mods.
-![enabling mods](https://i.imgur.com/TBkR0Hx.png)
+![enabling mods](https://cdn.discordapp.com/attachments/863178638216134676/864300737604354078/unknown.png)
 ### 3. Click on the "Play" button.
-![play button](https://i.imgur.com/FQ4tAjd.png)
+![play button](https://cdn.discordapp.com/attachments/863178638216134676/864302211143827456/unknown.png)
 ### 4. Click on "**Open Editor**".
 
-![Open editor](https://i.imgur.com/6HbJWbX.png)
+![Open editor](https://cdn.discordapp.com/attachments/863178638216134676/864302953916923904/unknown.png)
 
 **Then select the map** you want to play on and click "Select".
 
