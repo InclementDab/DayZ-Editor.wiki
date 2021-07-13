@@ -6,7 +6,7 @@
 
 This is the main file format of the DayZ Editor. Use this for saving / loading your files
 
-![DZE format](https://i.imgur.com/tdMNc92.jpg)
+![DZE format](https://cdn.discordapp.com/attachments/863178638216134676/864343105631944734/unknown.png)
 
 **DayZ Expansion Mapping (.map)**
 
@@ -22,4 +22,4 @@ This is the main file format of the DayZ Editor. Use this for saving / loading y
 
 **DayZ Mission File (init.c)**
 
-![INIT C Format](https://i.imgur.com/XfjwQUZ.png) 
+![INIT C Format](https://cdn.discordapp.com/attachments/863178638216134676/864343515303903294/unknown.png) 
