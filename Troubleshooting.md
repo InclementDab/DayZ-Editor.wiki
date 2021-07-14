@@ -1,8 +1,15 @@
-_**Crash on loading ?**_ 
+## The game updated, now my deletions are back. What do i do?
 
-Check your script logs `%localappdata%/DayZ/` for something like this. 
-> ![Invalid Object Error](https://i.imgur.com/xj04DSR.png)
+Open the .dze file, then scroll down to the DeletedObjects section.
 
-Find that Invalid Object `BushHard_b_caraganaArborescens_2s_summer`per this example, and manually delete it from your dze file
+![Example Deletions](https://cdn.discordapp.com/attachments/863178638216134676/864681472904134676/unknown.png)
 
-![Example of Line to remove in DZE file](https://i.imgur.com/64c6vEo.png)
+Highlight all of the lines of numbers here.
+
+![Example Deletions highlight](https://cdn.discordapp.com/attachments/863178638216134676/864681793840087081/unknown.png)
+
+Then press backspace to remove them.
+
+![Example Removed Deletions closed](https://cdn.discordapp.com/attachments/863178638216134676/864682124291473408/unknown.png)
+
+Save the file. Now you will need to redelete the objects from the map inside of the Editor. 
