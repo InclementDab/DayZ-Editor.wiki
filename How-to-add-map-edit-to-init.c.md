@@ -26,7 +26,7 @@ Ok .. now for the objects you placed on the map ..below void main (see image)
 
 ![adding objects](https://cdn.discordapp.com/attachments/863178638216134676/872499317175361546/unknown.png)
 
-![adding objects](https://cdn.discordapp.com/attachments/863178638216134676/872499317175361546/unknown.png)
+![adding objects](https://cdn.discordapp.com/attachments/863178638216134676/872510299356397658/unknown.png)
 
 Save the file and your done.. BUT, read on for loot in the buildings 
 
