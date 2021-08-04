@@ -14,13 +14,13 @@ This is what it looks like before any changes
 
 Now as pictured, add a space above the text void main()
 
-![Line above main void](https://cdn.discordapp.com/attachments/863178638216134676/872498808414683167/unknown.png)
+![Line above main void](https://cdn.discordapp.com/attachments/863178638216134676/872514851942047824/unknown.png)
 
 Next copy and paste your the top portion of the init.c code that you exported from dayz editor, in that space you just created... (see image)
 
 ![extra visual](https://cdn.discordapp.com/attachments/863178638216134676/872497474063978537/unknown.png)
 
-![add spawnobjects](https://cdn.discordapp.com/attachments/863178638216134676/872499010328469574/unknown.png)
+![add spawnobjects](https://cdn.discordapp.com/attachments/863178638216134676/872515130246709298/unknown.png)
 
 Ok .. now for the objects you placed on the map ..below void main (see image)
 
@@ -34,7 +34,7 @@ One last thing to add .. this piece of code .. if you have buildings that you wa
 GetCEApi().ExportProxyData(Vector(7500, GetGame().SurfaceY(7500, 7500), 7500), 20000); 
 Save the file, restart your server... `(see image)`
 
-![add to spawn loot](https://i.imgur.com/FEtUrd1.png)
+![add to spawn loot](https://cdn.discordapp.com/attachments/863178638216134676/872519215213604864/unknown.png)
 
 Only run this one time for every map edit you add .. then put the // back and save the file and restart the server. Now all the buildings you added will spawn loot.
 
