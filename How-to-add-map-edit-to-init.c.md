@@ -18,9 +18,9 @@ Now as pictured, add a space above the text void main()
 
 Next copy and paste your the top portion of the init.c code that you exported from dayz editor, in that space you just created... (see image)
 
-![add spawnobjects](https://cdn.discordapp.com/attachments/863178638216134676/872499010328469574/unknown.png)
-
 ![extra visual](https://cdn.discordapp.com/attachments/863178638216134676/872497474063978537/unknown.png)
+
+![add spawnobjects](https://cdn.discordapp.com/attachments/863178638216134676/872499010328469574/unknown.png)
 
 Ok .. now for the objects you placed on the map ..below void main (see image)
 
