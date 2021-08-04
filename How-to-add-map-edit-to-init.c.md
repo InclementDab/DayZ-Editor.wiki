@@ -10,19 +10,23 @@ Open the file you just created .. then open your init.c in your `(\mpmissions\da
 
 This is what it looks like before any changes
 
-![Your init.c pre-changes](https://i.imgur.com/I7X2I62.png)
+![Your init.c pre-changes](https://cdn.discordapp.com/attachments/863178638216134676/872495551059464202/unknown.png)
 
-Now as pictured , add a space above the text void main()
+Now as pictured, add a space above the text void main()
 
-![Line above main void](https://i.imgur.com/yQsVqPg.png)
+![Line above main void](https://cdn.discordapp.com/attachments/863178638216134676/872498808414683167/unknown.png)
 
 Next copy and paste your the top portion of the init.c code that you exported from dayz editor, in that space you just created... (see image)
 
-![add objects](https://i.imgur.com/5oFHUCO.png)
+![add spawnobjects](https://cdn.discordapp.com/attachments/863178638216134676/872499010328469574/unknown.png)
+
+![extra visual](https://cdn.discordapp.com/attachments/863178638216134676/872497474063978537/unknown.png)
 
 Ok .. now for the objects you placed on the map ..below void main (see image)
 
-![adding objects](https://i.imgur.com/xpe2bIi.png)
+![adding objects](https://cdn.discordapp.com/attachments/863178638216134676/872499317175361546/unknown.png)
+
+![adding objects](https://cdn.discordapp.com/attachments/863178638216134676/872499317175361546/unknown.png)
 
 Save the file and your done.. BUT, read on for loot in the buildings 
 
