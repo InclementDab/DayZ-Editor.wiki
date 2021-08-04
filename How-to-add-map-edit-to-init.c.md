@@ -34,11 +34,13 @@ One last thing to add .. this piece of code .. if you have buildings that you wa
 GetCEApi().ExportProxyData(Vector(7500, GetGame().SurfaceY(7500, 7500), 7500), 20000); 
 Save the file, restart your server... `(see image)`
 
-![add to spawn loot](https://cdn.discordapp.com/attachments/863178638216134676/872519215213604864/unknown.png)
+![add to export loot](https://cdn.discordapp.com/attachments/863178638216134676/872519215213604864/unknown.png)
 
 Only run this one time for every map edit you add .. then put the // back and save the file and restart the server. Now all the buildings you added will spawn loot.
 
 BUT .. before you shut the server down , the server will create a new `mapgroupspos.xml` after the above command scours the init.c for new buildings and it will create it in `mpmissions\dayzOffline.chernarusplus\storage_1\export` or what ever map your running .. in the export1 folder you will see `mapgroupspos.xml` file, copy and paste that overwriting your old file in `mpmissions`
+
+![Commenting out loot export](https://cdn.discordapp.com/attachments/863178638216134676/872519568134922301/unknown.png)
 
 Now if you have replaced the `//` GetCEApi().ExportProxyData(Vector(7500, GetGame().SurfaceY(7500, 7500), 7500), 20000);  you can save your init.c and restart server.
 
