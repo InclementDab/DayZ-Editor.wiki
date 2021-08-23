@@ -20,7 +20,7 @@ Instructions:
 
 **VPP / Expansion**
 > - Allows Object placement
-> - Does not allow loot to be spawned
+> - Allows loot to be spawned
 > - Does not allow object deletion
 
 ## Other ways to Export.
