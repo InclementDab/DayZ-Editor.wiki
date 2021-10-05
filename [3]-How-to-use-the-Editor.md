@@ -50,10 +50,10 @@ The Cut, Copy and Paste tools can adhere to the Grounding mode.
 
 ## File:
 
-#### All file locations are inside Documents\DayZ\Editor folder. (Note this has been moved as of DayZ 1.13)
+#### All file locations are inside Documents\DayZ\Editor\missions\"map" folder. (Note this has been moved as of DayZ 1.13)
 
 ### Save
-The save option opens up a window for you to name and save your file. The saved files can be found inside your Profiles folder on your PC. Documents\DayZ\Editor
+The save option opens up a window for you to name and save your file. The saved files can be found inside your Profiles folder on your PC. Documents\DayZ\Editor\missions\"map".
 
 ### Open
 Used for opening up your saved files [THIS WILL DELETE WHATEVER UNSAVED OBJECTS ARE IN YOUR MAP] 
