@@ -16,18 +16,26 @@ Keys listed are for a QWERTY keyboard / US Standard
 
 
 ### Object Commands
-| Command           | Key      |
-|-------------------|----------|
-| Undo              | Ctrl + Z |
-| Redo              | Ctrl + Y |
-| Select All        | Ctrl + A |
-| Delete            | Delete   |
-| Cut               | Ctrl + X |
-| Copy              | Ctrl + C |
-| Paste             | Ctrl + V |
-| Object Properties | Ctrl + T |
-| Lock              | L        |
-| Unlock            | Ctrl + L |
+| Command            	| Key           |
+|-----------------------|---------------|
+| Undo                  | Ctrl + Z      |
+| Redo                  | Ctrl + Y      |
+| Select All            | Ctrl + A      |
+| Delete                | Delete        |
+| Cut                   | Ctrl + X      |
+| Copy                  | Ctrl + C      |
+| Paste                 | Ctrl + V      |
+| Object Properties     | Ctrl + T      |
+| Lock                  | L             |
+| Unlock                | Ctrl + L      |
+| Move Objects -X axis  | Left Arrow    |
+| Move Objects +X axis  | Right Arrow   |
+| Move Objects -Z axis  | Down Arrow    |
+| Move Objects +Z axis  | Up Arrow      |
+| Move Objects -Y axis  | Page Up       |
+| Move Objects +Y axis  | Page Down     |
+|-----------------------|---------------|
+| Use shift modifier to slow movement   |        
 
 ### Placement Commands
 | Command               | Key                  |
@@ -39,7 +47,7 @@ Keys listed are for a QWERTY keyboard / US Standard
 | Make Selection        | Click Object         |
 | Toggle Selection      | Ctrl + Click Object  |
 | Continuous Selection  | Shift + Click Object |
-| Add World Object | Shift + Middle Mouse |
+| Delete World Object   | Shift + Middle Mouse |
 
 ### Interface Commands
 | Command      | Key         |
@@ -61,7 +69,7 @@ Keys listed are for a QWERTY keyboard / US Standard
 ### Cinematic Camera
 | Command | Key              |
 |---------|------------------|
-| Add Node   | P  |
+| Add Node   |    |
 |     |           |
 |     |           |
 
