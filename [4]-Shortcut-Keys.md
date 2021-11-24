@@ -79,5 +79,7 @@ Use shift modifier to slow movement
 |---------|------------------|
 | Play as character   | HOME |
 | Back to Editor      | HOME |
+Player Inventory      | Tab |
+Exit Player Inventory | ESC |
 | Inventory Editor    | Ctrl + Tab |
 | Exit Inventory Editor | ESC / Ctrl + Tab |
