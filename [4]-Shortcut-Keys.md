@@ -37,13 +37,15 @@ Keys listed are for a QWERTY keyboard / US Standard
 
 Use shift modifier to slow movement       
 
-### Placement Commands
+### Tools
 | Command               | Key                  |
 |-----------------------|----------------------|
 | Toggle Magnet Mode    | Ctrl + 1             |
 | Toggle Ground Mode    | Ctrl + 2             |
-| Toggle Snap Mode      | Ctrl + 3             |
+| Toggle Snap Mode (Disabled) |             |
 | Toggle Collision Mode | Ctrl + 4             |
+| Toggle Camera Light   | Ctrl + 5             |
+| Toggle Ruler          | (future)             |
 | Make Selection        | Click Object         |
 | Toggle Selection      | Ctrl + Click Object  |
 | Continuous Selection  | Shift + Click Object |
@@ -67,14 +69,15 @@ Use shift modifier to slow movement
 | Go down       | Z               |
 
 ### Cinematic Camera
-| Command | Key              |
-|---------|------------------|
-| Add Node   |    |
-|     |           |
-|     |           |
+| Command  | Key              |
+|----------|------------------|
+| Add Node |                  |
+| Run      |                  |
 
 ### Character Commands
 | Command | Key              |
 |---------|------------------|
 | Play as character   | HOME |
 | Back to Editor      | HOME |
+| Inventory Editor    | Ctrl + Tab |
+| Exit Inventory Editor | ESC / Ctrl + Tab |
