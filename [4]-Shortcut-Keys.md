@@ -34,8 +34,8 @@ Keys listed are for a QWERTY keyboard / US Standard
 | Move Objects +Z axis  | Up Arrow      |
 | Move Objects -Y axis  | Page Up       |
 | Move Objects +Y axis  | Page Down     |
-|-----------------------|---------------|
-| Use shift modifier to slow movement   |        
+
+Use shift modifier to slow movement       
 
 ### Placement Commands
 | Command               | Key                  |
