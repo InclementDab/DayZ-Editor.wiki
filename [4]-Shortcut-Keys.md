@@ -37,7 +37,7 @@ Keys listed are for a QWERTY keyboard / US Standard
 
 Use shift modifier to slow movement       
 
-### Tools
+### Tool Commands
 | Command               | Key                  |
 |-----------------------|----------------------|
 | Toggle Magnet Mode    | Ctrl + 1             |
