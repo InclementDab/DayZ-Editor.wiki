@@ -1,6 +1,7 @@
 **WARNING - DayZ Editor is only to be used offline, it's not a server mod.**
 
-**Console Users. DayZ Editor can be used to make Object Spawner .jsons that work with console builds. You must not load the mod BuilderItems. Placing objects from this mod will not work for you because the mod is not available on consoles. Ignoring this mod will streamline your process.**
+## Console Users.
+**DayZ Editor can be used to make Object Spawner .jsons that work with console builds. You must not load the mod BuilderItems. Placing objects from this mod will not work for you because the mod is not available on consoles. Ignoring this mod will streamline your process.**
 
 ## Downloading the mods
 
