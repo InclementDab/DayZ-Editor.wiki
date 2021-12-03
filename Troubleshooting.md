@@ -12,6 +12,6 @@
 
 1. Make sure you're checking the exact correct location.
 
-2. Check the Documents/DayZ Exp/Editor folder, then the appdata/local/DayZ/Editor folder (and the appdata/local//DayZ Exp/Editor (Legacy locations of OLD builds))
+2. Check the Documents/DayZ Exp/Editor folder, then the appdata/local/DayZ/Editor folder (and the appdata/local/DayZ Exp/Editor (Legacy locations of OLD builds))
 
 3. Windows Ransomware Protection maybe denying DayZ write access to that location. You may need to temporarily turn off the protection to allow
