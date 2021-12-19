@@ -51,7 +51,7 @@ Changes Cameras movement speed.
 
 ![Preferences](https://cdn.discordapp.com/attachments/863178638216134676/863653841669062676/unknown.png)
 
-**Brush File:** Path to the EditorBrushes.xml `Documents\DayZ\Editor` used by the Brush Tool.
+**Brush File:** Path to the EditorBrushes.xml `Documents\DayZ\Editor` used by the Brush Tool. (Default set-path `$profile:/Editor/EditorBrushes.xml`)
 
 **Show Object Markers:** Shows / Hides object markers.
 
@@ -73,7 +73,7 @@ Changes Cameras movement speed.
 
 ![Preferences](https://cdn.discordapp.com/attachments/863178638216134676/863654394763280405/unknown.png)
 
-**Loot Spawns File:** Path to the MapGroupProto.xml `Documents\DayZ\Editor` used during loot spawn Editing
+**Loot Spawns File:** Path to the MapGroupProto.xml `Documents\DayZ\Editor` used during loot spawn Editing (Default set-path `$profile:/Editor/MapGroupProto.xml`)
 
 **Modal Dialogs:** When enabled, your camera and position will be locked while dialogs are open. (Disabling this is much more akin to COM style editing)
 
