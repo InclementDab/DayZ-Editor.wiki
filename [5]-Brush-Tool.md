@@ -25,9 +25,9 @@ Then in the entry you just copied and pasted, change the name to what ever you w
 
 You can adjust the starting frequency and elevation `(zoffset)` of the brush items by adjusting the values. Values too low, or too far into the negatives may put the object under the map.
 
-Start Dayz Editor, place down a few items you want to be in your new brush. Then save the edit to a file (example Wood_debris)
+Start Dayz Editor, place down a few items you want to be in your new brush. Then save the edit to a file (Uncheck binarize only if using to make a new brush. Or just open the backupdze) (example Wood_debris)
 
-![Editor Objects](https://i.imgur.com/A2aLjh8.png)
+![Editor Objects](https://cdn.discordapp.com/attachments/863178638216134676/922068726797447198/unknown.png)
 
 Then go back to your Editor Files location `(Documents\DayZ\Editor)` open the file Wood_debris.dze in the file you will see the object names of each item you placed.
 
