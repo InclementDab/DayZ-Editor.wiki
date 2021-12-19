@@ -67,6 +67,9 @@ Use shift modifier to slow movement
 | Fast speed    | SHIFT           |
 | Go up         | Q               |
 | Go down       | Z               |
+| Camera Speed  | C + Mouse Wheel Up/Down            |
+
+You must set mousewheel inside DayZs controls
 
 ### Cinematic Camera
 | Command  | Key              |
