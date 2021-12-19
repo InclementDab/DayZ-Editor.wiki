@@ -31,8 +31,6 @@ Start Dayz Editor, place down a few items you want to be in your new brush. Then
 
 Then go back to your Editor Files location `(Documents\DayZ\Editor)` open the file Wood_debris.dze in the file you will see the object names of each item you placed.
 
-![Object Names](https://i.imgur.com/Esc7dQT.png)
-
 ```
 {
 	"Type": "bldr_plnt_c_branches_deciduous_summer",
@@ -83,12 +81,17 @@ Then go back to your Editor Files location `(Documents\DayZ\Editor)` open the fi
 	"Flags": 8
 }
 ```
- 
 
 Copy the class names one by one, and replace them in the brush you copied.
 I added the `(frequency)` and `(zoffset)` at the end.
 
-![copy and paste](https://i.imgur.com/QtmeDR2.png)
+```
+        <Brush name="Picea_mature">
+		<BrushObject type="bldr_plnt_d_piceaabies_fallenb" frequency="0.2" zoffset="-2"/>
+		<BrushObject type="bldr_plnt_d_piceaabies_fallenc" frequency="0.07" zoffset="-2"/>
+		<BrushObject type="bldr_plnt_c_branches_deciduous_summer" frequency="0.07" zoffset="-2"/>
+	</Brush>
+```
 
 Adjust any values until you are happy with it by saving the brush. Open the editor and test the brush.
 If it needs more adjustments. Make any edits to the brush then use Editor > Reload Brushes.
