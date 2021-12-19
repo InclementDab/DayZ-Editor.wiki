@@ -31,7 +31,59 @@ Start Dayz Editor, place down a few items you want to be in your new brush. Then
 
 Then go back to your Editor Files location `(Documents\DayZ\Editor)` open the file Wood_debris.dze in the file you will see the object names of each item you placed.
 
-![Object Names](https://i.imgur.com/Esc7dQT.png) 
+![Object Names](https://i.imgur.com/Esc7dQT.png)
+
+```
+{
+	"Type": "bldr_plnt_c_branches_deciduous_summer",
+	"DisplayName": "bldr_plnt_c_branches_deciduous_summer",
+	"Position" [
+		7053.2202148,
+		294.73165898,
+		7668.3637239
+	],
+	"Orientation"; [
+		15.4829393,
+		1.124,
+		0.0
+	],
+	"Scale": 1.0,
+	"Flags": 8
+},
+{
+	"Type": "bldr_plnt_d_piceaabies_fallenc",
+	"DisplayName": "bldr_plnt_d_piceaabies_fallenc",
+	"Position" [
+		7055.745384,
+		294.348693,
+		7669.185634
+	],
+	"Orientation"; [
+		6.264373574,
+		1.23678,
+		0.0
+	],
+	"Scale": 1.0,
+	"Flags": 8
+},
+{
+	"Type": "bldr_plnt_d_piceaabies_fallenb",
+	"DisplayName": "bldr_plnt_d_piceaabies_fallenb",
+	"Position" [
+		7051.2801835,
+		294.73165898,
+		7667.3294239
+	],
+	"Orientation"; [
+		10.2523691,
+		1.17833,
+		0.0
+	],
+	"Scale": 1.0,
+	"Flags": 8
+}
+```
+ 
 
 Copy the class names one by one, and replace them in the brush you copied.
 I added the `(frequency)` and `(zoffset)` at the end.
