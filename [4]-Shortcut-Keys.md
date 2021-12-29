@@ -34,6 +34,7 @@ Keys listed are for a QWERTY keyboard / US Standard
 | Move Objects +Z axis  | Up Arrow      |
 | Move Objects -Y axis  | Page Up       |
 | Move Objects +Y axis  | Page Down     |
+| Move Objects Slow  | Hold ALT + Axis button |
 
 Use shift modifier to slow movement       
 
@@ -42,14 +43,15 @@ Use shift modifier to slow movement
 |-----------------------|----------------------|
 | Toggle Magnet Mode    | Ctrl + 1             |
 | Toggle Ground Mode    | Ctrl + 2             |
-| Toggle Snap Mode (Disabled) |             |
+| Toggle Snap Mode (Disabled) |                |
 | Toggle Collision Mode | Ctrl + 4             |
 | Toggle Camera Light   | Ctrl + 5             |
 | Toggle Ruler          | (future)             |
 | Make Selection        | Click Object         |
-| Toggle Selection      | Ctrl + Click Object  |
+| Toggle Selection      | Ctrl + Click Object Marker |
 | Continuous Selection  | Shift + Click Object |
 | Delete World Object   | Shift + Middle Mouse |
+| Get Object from World | Ctrl + Left Click World Object |
 
 ### Interface Commands
 | Command      | Key         |
@@ -68,8 +70,6 @@ Use shift modifier to slow movement
 | Go up         | Q               |
 | Go down       | Z               |
 | Camera Speed  | C + Mouse Wheel Up/Down            |
-
-You must set mousewheel inside DayZs controls
 
 ### Cinematic Camera
 | Command  | Key              |
