@@ -50,7 +50,7 @@ Use shift modifier to slow movement
 | Make Selection        | Click Object         |
 | Toggle Selection      | Ctrl + Click Object Marker |
 | Continuous Selection  | Shift + Click Object |
-| Delete World Object   | Shift + Middle Mouse |
+| Delete World Object   | Ctrl + Middle Mouse |
 | Get Object from World | Ctrl + Left Click World Object |
 
 ### Interface Commands
