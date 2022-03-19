@@ -28,6 +28,7 @@ Keys listed are for a QWERTY keyboard / US Standard
 | Object Properties     | Ctrl + T      |
 | Lock                  | L             |
 | Unlock                | Ctrl + L      |
+| Copy Object Coords    | P             |
 | Move Objects -X axis  | Left Arrow    |
 | Move Objects +X axis  | Right Arrow   |
 | Move Objects -Z axis  | Down Arrow    |
