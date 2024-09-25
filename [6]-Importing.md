@@ -8,7 +8,6 @@ This is where you want to drop your mapping to later edit. This "Editor" folder 
 
 ![in the editor folder](https://cdn.discordapp.com/attachments/863178638216134676/864315429568643102/unknown.png)
 
-
 ## How to import mapping while in the game?
 
 On the top left corner of your screen go to **file**, **import** and then select the correct format you wish to import into the editor
@@ -19,6 +18,6 @@ Then enter the name of your file (without the .format at the end as shown here) 
 
 ![importing](https://cdn.discordapp.com/attachments/863178638216134676/864317639168884757/unknown.png)
 
-And voilà here is your imported mapping!
+And voilà, here's your imported build!
 
 ![Finished importing](https://cdn.discordapp.com/attachments/863178638216134676/864320104220852235/EditorSampleBuild.png)
